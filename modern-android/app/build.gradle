@@ -1,0 +1,14 @@
+apply plugin: 'com.android.application'
+
+android {
+    namespace 'club.weble.app'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'club.weble.app'
+        minSdk 23
+        targetSdk 35
+        versionCode 1
+        versionName '0.1.0-internal'
+    }
+}
