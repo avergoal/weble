@@ -1,5 +1,13 @@
 ﻿<resources>
-    <color name="weble_background">#F6F8FF</color>
-    <color name="weble_primary">#1667F2</color>
+    <color name="weble_blue">#2C8FC6</color>
+    <color name="weble_cyan">#2EADF2</color>
+    <color name="weble_slate">#648895</color>
+    <color name="weble_bg">#F6F8FF</color>
+    <color name="weble_card">#FFFFFF</color>
+    <color name="weble_border">#E6EEF2</color>
     <color name="weble_text">#14213D</color>
+    <color name="weble_muted">#667085</color>
+    <color name="weble_error">#B42318</color>
+    <color name="weble_success">#027A48</color>
+    <color name="weble_background">#F6F8FF</color>
 </resources>

@@ -5,6 +5,8 @@
     <application
         android:allowBackup="false"
         android:label="Weble"
+        android:icon="@drawable/weble_logo_mini"
+        android:roundIcon="@drawable/weble_logo_mini"
         android:theme="@style/AppTheme"
         android:usesCleartextTraffic="false">
         <activity
